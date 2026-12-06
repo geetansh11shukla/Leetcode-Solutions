@@ -36,7 +36,7 @@ void PO(Node * root)
         }
 }
 vector<int> preorder(Node* root) {
-    ans.clear();
+    // ans.clear();
     PO(root);
     return ans;
 }
